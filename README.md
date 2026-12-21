@@ -18,3 +18,7 @@
 
 - Looking for my first junior .NET backend role
 - Working on my English, and on testing and deployment for the projects above
+
+## Connect
+
+- LinkedIn: https://www.linkedin.com/in/mahmoud-mostafa-ba6743203
