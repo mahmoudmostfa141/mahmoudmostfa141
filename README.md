@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Mahmoud 👋
 
-<!--
-**mahmoudmostfa141/mahmoudmostfa141** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+.NET backend developer in Egypt, building REST APIs with ASP.NET Core.
 
-Here are some ideas to get you started:
+## What I work with
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- C# and .NET 8, ASP.NET Core Web API
+- EF Core, SQL Server, code-first migrations
+- ASP.NET Core Identity, JWT and role-based authorization
+- SignalR, Swagger / OpenAPI
+- Git and GitHub
+
+## What I have built
+
+**[ISHMS](https://github.com/mahmoudmostfa141/ISHMS)** — a hospital management REST API: patient admission workflow, bed and ward assignment, automatic NEWS-based triage, ISBAR shift-handover reports and drug-interaction checks. ASP.NET Core 8, EF Core, SQL Server, JWT with four roles.
+
+## Right now
+
+- Looking for my first junior .NET backend role
+- Working on my English, and on testing and deployment for the projects above
